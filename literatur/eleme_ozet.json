@@ -1,0 +1,30 @@
+{
+ "havuz": 303,
+ "yineleyen": 1,
+ "asama1_okunan": 302,
+ "asama1": {
+  "oz_yok": 21,
+  "birim_konu": 83
+ },
+ "asama2_okunan": 198,
+ "asama2_dahil": 19,
+ "asama2_dislanan": {
+  "X2": 32,
+  "X1": 143,
+  "X3": 4
+ },
+ "hedefli_dahil": 9,
+ "hedefli_dislanan": {
+  "X4": 2
+ },
+ "toplam_dahil": 28,
+ "tema_dagilim": {
+  "T1": 9,
+  "T2": 7,
+  "T3": 7,
+  "T4": 10,
+  "T5": 3,
+  "T6": 8
+ },
+ "coklu_tema": 15
+}

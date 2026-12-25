@@ -1,0 +1,158 @@
+dahil 18 ['BE', 'BG', 'DE', 'IE', 'EL', 'ES', 'HR', 'CY', 'LU', 'HU', 'NL', 'AT', 'PL', 'PT', 'SI', 'SK', 'FI', 'SE']
+dislanan ['CZ', 'DK', 'EE', 'FR', 'IT', 'LV', 'LT', 'MT', 'RO']
+bayraklar 2026 kosullu: {}
+bayraklar K1 2026: {}
+K1 {'BE': np.float64(50.3), 'BG': np.float64(17.2), 'CZ': np.float64(35.4), 'DK': np.float64(58.8), 'DE': np.float64(36.9), 'EE': np.float64(34.1), 'IE': np.float64(29.4), 'EL': np.float64(18.4), 'ES': np.float64(33.0), 'FR': np.float64(31.3), 'HR': np.float64(23.9), 'IT': np.float64(29.5), 'CY': np.float64(20.2), 'LV': np.float64(18.5), 'LT': np.float64(34.7), 'LU': np.float64(49.8), 'HU': np.float64(17.5), 'MT': np.float64(31.9), 'NL': np.float64(58.8), 'AT': np.float64(48.1), 'PL': np.float64(17.5), 'PT': np.float64(19.6), 'RO': np.float64(12.0), 'SI': np.float64(37.8), 'SK': np.float64(28.1), 'FI': np.float64(55.1), 'SE': np.float64(48.9), 'TR': np.float64(13.9), 'EU27_2020': np.float64(32.5)} K1 2025 AB 19.9
+
+-- temsil
+medyan 31.2 31.9 U 83.5 p 0.918 cliff 0.0309 gini18 0.2507 gini27 0.2403
+
+-- Tablo 2
+K1 32.5 13.9
+MKTG_SLS 41.2 51.0
+PRD 24.4 43.3
+ORG_BAM 40.0 42.4
+LOG 7.9 18.5
+ICT_SECU 22.2 24.2
+FIN 28.3 34.6
+RND_INN_ACT 20.3 46.5
+
+-- Tablo 3 betimsel
+MKTG_SLS 41.02 14.6 18.3 LU 67.5 AT gini 0.2021 theil 0.0582
+PRD 24.14 11.22 8.1 HR 49.5 FI gini 0.2656 theil 0.0992
+ORG_BAM 43.29 10.14 16.4 SK 57.4 FI gini 0.1312 theil 0.029
+LOG 8.99 3.8 3.2 EL 17.4 PT gini 0.2366 theil 0.0812
+ICT_SECU 24.17 8.22 14.5 SK 45.0 EL gini 0.1885 theil 0.0509
+FIN 25.88 8.32 3.8 HR 39.2 PL gini 0.1776 theil 0.0595
+RND_INN_ACT 24.63 8.95 12.0 DE 52.3 FI gini 0.1906 theil 0.0568
+K1 33.92 14.64 17.2 BG 58.8 NL gini 0.2507 theil 0.0883
+gini sira 2026 {'MKTG_SLS': 5, 'PRD': 7, 'ORG_BAM': 1, 'LOG': 6, 'ICT_SECU': 3, 'FIN': 2, 'RND_INN_ACT': 4} gini-theil rho 0.786
+gini sira AMB {'MKTG_SLS': 2, 'PRD': 6, 'ORG_BAM': 1, 'LOG': 7, 'ICT_SECU': 3, 'FIN': 4, 'RND_INN_ACT': 5}
+gini sira kosulsuz {'MKTG_SLS': 5, 'PRD': 7, 'ORG_BAM': 3, 'LOG': 1, 'ICT_SECU': 2, 'FIN': 4, 'RND_INN_ACT': 6} [0.346 0.415 0.312 0.274 0.282 0.345 0.355]
+2025 n 26 ['FR'] gini sira 2025 {'MKTG_SLS': 2, 'PRD': 3, 'ORG_BAM': 1, 'LOG': 7, 'ICT_SECU': 5, 'FIN': 6, 'RND_INN_ACT': 4} [0.159 0.17  0.142 0.203 0.192 0.2   0.177]
+2025 ortak 18 gini sira {'MKTG_SLS': 2, 'PRD': 3, 'ORG_BAM': 1, 'LOG': 6, 'ICT_SECU': 7, 'FIN': 5, 'RND_INN_ACT': 4}
+ozdeslik en yuksek sapma 0.077
+
+-- ayristirma
+MKTG_SLS payK1 0.605 payC 0.379 kov 0.016
+PRD payK1 0.376 payC 0.431 kov 0.192
+ORG_BAM payK1 0.629 payC 0.267 kov 0.099
+LOG payK1 0.681 payC 0.621 kov -0.296
+ICT_SECU payK1 0.765 payC 0.38 kov -0.145
+FIN payK1 0.363 payC 0.482 kov 0.151
+RND_INN_ACT payK1 0.566 payC 0.32 kov 0.123
+
+-- BCa (elle)
+MKTG_SLS gini (0.202, [0.167, 0.269]) theil (0.058, [0.038, 0.099])
+PRD gini (0.266, [0.212, 0.356]) theil (0.099, [0.062, 0.174])
+ORG_BAM gini (0.131, [0.092, 0.235]) theil (0.029, [0.012, 0.089])
+LOG gini (0.237, [0.179, 0.322]) theil (0.081, [0.047, 0.146])
+ICT_SECU gini (0.188, [0.145, 0.251]) theil (0.051, [0.029, 0.091])
+FIN gini (0.178, [0.117, 0.335]) theil (0.059, [0.021, 0.209])
+RND_INN_ACT gini (0.191, [0.132, 0.293]) theil (0.057, [0.025, 0.126])
+K1 gini (0.251, [0.215, 0.291]) theil (0.088, [0.061, 0.124])
+  PRD - MKTG_SLS (0.063, [0.005, 0.144]) SIFIR DISI
+  MKTG_SLS - ORG_BAM (0.071, [-0.015, 0.129]) sifir icerir
+  LOG - MKTG_SLS (0.035, [-0.037, 0.123]) sifir icerir
+  MKTG_SLS - ICT_SECU (0.014, [-0.069, 0.076]) sifir icerir
+  MKTG_SLS - FIN (0.025, [-0.115, 0.099]) sifir icerir
+  MKTG_SLS - RND_INN_ACT (0.011, [-0.074, 0.087]) sifir icerir
+  PRD - ORG_BAM (0.134, [0.08, 0.215]) SIFIR DISI
+  PRD - LOG (0.029, [-0.057, 0.119]) sifir icerir
+  PRD - ICT_SECU (0.077, [-0.004, 0.172]) sifir icerir
+  PRD - FIN (0.088, [0.015, 0.155]) SIFIR DISI
+  PRD - RND_INN_ACT (0.075, [-0.002, 0.165]) sifir icerir
+  LOG - ORG_BAM (0.105, [0.024, 0.185]) SIFIR DISI
+  ICT_SECU - ORG_BAM (0.057, [-0.012, 0.123]) sifir icerir
+  FIN - ORG_BAM (0.046, [-0.022, 0.189]) sifir icerir
+  RND_INN_ACT - ORG_BAM (0.059, [-0.013, 0.143]) sifir icerir
+  LOG - ICT_SECU (0.048, [-0.032, 0.109]) sifir icerir
+  LOG - FIN (0.059, [-0.037, 0.152]) sifir icerir
+  LOG - RND_INN_ACT (0.046, [-0.075, 0.144]) sifir icerir
+  ICT_SECU - FIN (0.011, [-0.127, 0.083]) sifir icerir
+  RND_INN_ACT - ICT_SECU (0.002, [-0.082, 0.114]) sifir icerir
+  RND_INN_ACT - FIN (0.013, [-0.123, 0.126]) sifir icerir
+cift 21 sifir iceren 17
+  MKTG_SLS -K1 (-0.049, [-0.113, 0.035]) sifir icerir
+  PRD -K1 (0.015, [-0.07, 0.106]) sifir icerir
+  ORG_BAM -K1 (-0.119, [-0.181, -0.024]) SIFIR DISI
+  LOG -K1 (-0.014, [-0.097, 0.059]) sifir icerir
+  ICT_SECU -K1 (-0.062, [-0.128, 0.01]) sifir icerir
+  FIN -K1 (-0.073, [-0.151, 0.056]) sifir icerir
+  RND_INN_ACT -K1 (-0.06, [-0.135, 0.052]) sifir icerir
+
+-- Spearman islevler
+min 0.138 max 0.809 medyan 0.52 holm<0.05 6
+   ('MKTG_SLS', 'PRD') 0.809 0.001
+   ('PRD', 'ORG_BAM') 0.771 0.0036
+   ('MKTG_SLS', 'ORG_BAM') 0.761 0.0047
+   ('ORG_BAM', 'RND_INN_ACT') 0.725 0.0118
+K1-yogunluk rho 0.138 p 0.584 BCa (0.138, [-0.411, 0.602])
+K1-islev {'MKTG_SLS': (np.float64(0.05), np.float64(0.845)), 'PRD': (np.float64(0.151), np.float64(0.55)), 'ORG_BAM': (np.float64(0.136), np.float64(0.59)), 'LOG': (np.float64(-0.186), np.float64(0.46)), 'ICT_SECU': (np.float64(-0.028), np.float64(0.913)), 'FIN': (np.float64(0.234), np.float64(0.349)), 'RND_INN_ACT': (np.float64(0.158), np.float64(0.531))}
+
+-- PCA
+PC1 pay 0.5352 yukler [0.45  0.458 0.469 0.29  0.108 0.349 0.389] rho GE2 0.983 rho ANY 0.822 rho K1 0.155 0.539
+ANY aralik 50.2 SK 100.0 CY TR ANY 98.6 AB ANY 74.7
+ozdeslik 18 7 0.077
+ozdeslik 18 10 0.09
+ozdeslik 18+TR+AB 7 0.51
+ozdeslik 18+TR+AB 10 0.922
+ozdeslik 27+TR+AB 7 0.51
+ozdeslik 27+TR+AB 10 0.922
+
+-- Tablo 4A
+2 sil ward 0.295 sil km 0.295 ari 1.0 boyut [np.int64(13), np.int64(5)] km boyut [np.int64(13), np.int64(5)]
+3 sil ward 0.17 sil km 0.218 ari 0.38 boyut [np.int64(7), np.int64(6), np.int64(5)] km boyut [np.int64(7), np.int64(6), np.int64(5)]
+4 sil ward 0.222 sil km 0.242 ari 0.65 boyut [np.int64(7), np.int64(5), np.int64(4), np.int64(2)] km boyut [np.int64(7), np.int64(5), np.int64(4), np.int64(2)]
+5 sil ward 0.245 sil km 0.264 ari 0.64 boyut [np.int64(7), np.int64(5), np.int64(3), np.int64(2), np.int64(1)] km boyut [np.int64(7), np.int64(4), np.int64(4), np.int64(2), np.int64(1)]
+6 sil ward 0.243 sil km 0.263 ari 0.81 boyut [np.int64(7), np.int64(4), np.int64(3), np.int64(2), np.int64(1), np.int64(1)] km boyut [np.int64(6), np.int64(4), np.int64(4), np.int64(2), np.int64(1), np.int64(1)]
+Kume1 ['AT', 'PL', 'PT', 'FI', 'SE']
+Kume2 ['BE', 'BG', 'CY', 'DE', 'EL', 'ES', 'HR', 'HU', 'IE', 'LU', 'NL', 'SI', 'SK']
+
+-- Tablo 4B profil
+1 [60.4 39.2 53.8 11.9 25.3 31.3 31.1] K1 37.8 GE2 63.5 ort yogunluk 36.1
+2 [33.6 18.4 39.3  7.9 23.7 23.8 22.2] K1 32.4 GE2 43.0 ort yogunluk 24.1
+MKTG_SLS cliff 1.0 p 0.0002 holm 0.002
+PRD cliff 1.0 p 0.0002 holm 0.002
+ORG_BAM cliff 1.0 p 0.0002 holm 0.002
+LOG cliff 0.62 p 0.0486 holm 0.194
+ICT_SECU cliff 0.34 p 0.2983 holm 0.352
+FIN cliff 0.51 p 0.1172 holm 0.352
+RND_INN_ACT cliff 0.48 p 0.1433 holm 0.352
+K1 cliff 0.12 p 0.719
+
+perm gozlenen 0.295 null95 0.344 p 0.106
+LOO ort 0.852 tam 14 bozulan ['BE', 'HR', 'AT', 'FI'] [0.03 0.54 0.74 0.04]
+Jaccard {1: 0.675, 2: 0.77}
+
+TR [51.  43.3 42.4 18.5 24.2 34.6 46.5] ort 37.21 uzaklik {1: 2.9, 2: 4.98}
+kume1 oz uzaklik max 2.72 tum oz max 3.45 hangi HR
+en yakin [(2.52, 'PT'), (2.93, 'FI'), (3.26, 'PL'), (3.74, 'NL')]
+sira {'MKTG_SLS': 5, 'PRD': 2, 'ORG_BAM': 12, 'LOG': 1, 'ICT_SECU': 9, 'FIN': 3, 'RND_INN_ACT': 2} GE2 57.8 6 K1 sira 27 altinda ['RO'] K1 oran 0.428
+yogunluk sirasi [('FI', np.float64(42.34)), ('PL', np.float64(37.17)), ('PT', np.float64(35.39)), ('AT', np.float64(34.01))] TR ustunde 1 AB27 yogunluk 26.33 AB18 ort 27.45
+kosulsuz MKTG_SLS TR 7.1 AB 13.9 sira/19 17
+kosulsuz PRD TR 6.0 AB 8.2 sira/19 11
+kosulsuz ORG_BAM TR 5.9 AB 13.5 sira/19 18
+kosulsuz LOG TR 2.6 AB 2.7 sira/19 9
+kosulsuz ICT_SECU TR 3.4 AB 7.5 sira/19 17
+kosulsuz FIN TR 4.8 AB 9.6 sira/19 14
+kosulsuz RND_INN_ACT TR 6.5 AB 6.9 sira/19 12
+
+-- buyukluk
+10-49 n 18 TR 37.63 sira 2 ust ['FI'] TR K1 12.7 AB K1 28.8
+50-249 n 18 TR 35.07 sira 6 ust ['AT', 'PL', 'PT', 'FI', 'SE'] TR K1 16.7 AB K1 46.4
+GE250 n 18 TR 37.63 sira 10 ust ['BE', 'IE', 'ES', 'NL', 'AT', 'PL', 'PT', 'FI', 'SE'] TR K1 36.4 AB K1 70.8
+oran TR 2.866 AB 2.458 rho 0.001 p 0.997
+AMB TR 37.74 ustunde kaldigi ulke 13 AB18 ort 34.79 AB27 35.25
+
+-- Tablo 5
+ana n 18 k 2 0.295 DRI(k=2) 1.0 ('rho', np.float64(0.14), 'p', np.float64(0.584))
+AMB n 18 k 2 0.325 DRI(k=2) -0.11 ('rho', np.float64(0.44), 'p', np.float64(0.071))
+kosulsuz n 18 k 2 0.585 DRI(k=2) 0.25 ('rho', np.float64(0.9), 'p', np.float64(0.0))
+bilesim n 18 k 2 0.299 DRI(k=2) 0.55 
+ortalama baglanti sil 0.309 DRI 0.55 en iyi k 2
+kosulsuz kume {1: ['BG', 'DE', 'IE', 'EL', 'ES', 'HR', 'CY', 'LU', 'HU', 'PL', 'PT', 'SI', 'SK'], 2: ['BE', 'NL', 'AT', 'FI', 'SE']}
+2025 ortak18 n 18 k 3 0.287 DRI(k=2) -0.07 ('rho', np.float64(-0.07), 'p', np.float64(0.798))
+2025 26 n 26 k 3 0.184 DRI(k=2) 0.11 ('rho', np.float64(-0.24), 'p', np.float64(0.23))
+2025 bayrak: {'', 'b'} 2026 b bayragi K1: {''}
+stres-1 0.151

@@ -1,0 +1,84 @@
+{
+ "tarih_utc": "2026-12-23T11:48:26+00:00",
+ "sorgular": [
+  {
+   "tema": "T1",
+   "sorgu": "artificial intelligence adoption firms determinants technology organization environment",
+   "toplam_eslesme": 43911,
+   "alinan": 25
+  },
+  {
+   "tema": "T1",
+   "sorgu": "artificial intelligence adoption enterprises Europe survey evidence",
+   "toplam_eslesme": 55793,
+   "alinan": 25
+  },
+  {
+   "tema": "T1",
+   "sorgu": "AI adopters across countries firm-level",
+   "toplam_eslesme": 109173,
+   "alinan": 25
+  },
+  {
+   "tema": "T2",
+   "sorgu": "artificial intelligence business functions marketing production use firms",
+   "toplam_eslesme": 50660,
+   "alinan": 25
+  },
+  {
+   "tema": "T2",
+   "sorgu": "purposes of artificial intelligence use enterprises functional",
+   "toplam_eslesme": 93695,
+   "alinan": 25
+  },
+  {
+   "tema": "T3",
+   "sorgu": "digital divide European Union countries enterprises inequality",
+   "toplam_eslesme": 21361,
+   "alinan": 25
+  },
+  {
+   "tema": "T3",
+   "sorgu": "Gini Theil index technology diffusion inequality countries",
+   "toplam_eslesme": 491,
+   "alinan": 25
+  },
+  {
+   "tema": "T4",
+   "sorgu": "cluster analysis European Union countries digitalization enterprises",
+   "toplam_eslesme": 37256,
+   "alinan": 25
+  },
+  {
+   "tema": "T4",
+   "sorgu": "cluster analysis artificial intelligence adoption countries Europe",
+   "toplam_eslesme": 55625,
+   "alinan": 25
+  },
+  {
+   "tema": "T5",
+   "sorgu": "yapay zeka işletme Türkiye kullanım",
+   "toplam_eslesme": 3703,
+   "alinan": 25
+  },
+  {
+   "tema": "T5",
+   "sorgu": "Türkiye Avrupa Birliği dijitalleşme kümeleme analizi",
+   "toplam_eslesme": 251,
+   "alinan": 25
+  },
+  {
+   "tema": "T6",
+   "sorgu": "innovation assimilation gap adoption usage depth",
+   "toplam_eslesme": 4817,
+   "alinan": 25
+  },
+  {
+   "tema": "T6",
+   "sorgu": "post-adoption usage information technology firms countries",
+   "toplam_eslesme": 64433,
+   "alinan": 25
+  }
+ ],
+ "benzersiz_kayit": 303
+}
